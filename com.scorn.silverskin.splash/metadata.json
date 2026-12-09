@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "splicer scorn (voidrane)"
+            }
+        ],
+        "Description": "Silverskin splash: a skin window with a spinning disc and a black bar that fills with Plasma's loading stages.",
+        "Id": "com.scorn.silverskin.splash",
+        "License": "GPL-3.0-or-later",
+        "Name": "Silverskin",
+        "Version": "1.0",
+        "Website": "https://github.com/numbpill3d/silverskin-splash"
+    },
+    "X-Plasma-APIVersion": "2"
+}
